@@ -1,0 +1,361 @@
+{
+	"id": "b2bdeab9-2ed0-4137-afbf-abd070f06638",
+	"name": "Posts API Collection",
+	"timestamp": "2026-12-10T09:30:37.279Z",
+	"collection_id": "60776091-2090a895-5ec7-4cef-81d7-5eb3be952338",
+	"folder_id": 0,
+	"environment_id": "60776091-0b930907-5466-4928-8666-a9e9eacabdac",
+	"totalPass": 19,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2026-12-10T09:30:32.229Z",
+	"totalFail": 0,
+	"results": [
+		{
+			"id": "9add387f-6d18-4dc4-b972-468f46ad72e6",
+			"name": "Get All Posts",
+			"url": "https://jsonplaceholder.typicode.com/posts",
+			"time": 509,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200 OK": true,
+				"Response is a non-empty list of posts": true,
+				"Response time is under 2000ms": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200 OK": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response is a non-empty list of posts": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response time is under 2000ms": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				509
+			],
+			"allTests": [
+				{
+					"Status code is 200 OK": true,
+					"Response is a non-empty list of posts": true,
+					"Response time is under 2000ms": true
+				}
+			]
+		},
+		{
+			"id": "3e5a91e7-3a8e-4136-afc3-8bc6474f7b34",
+			"name": "Get Single Post",
+			"url": "https://jsonplaceholder.typicode.com/posts/1",
+			"time": 141,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200 OK": true,
+				"Post ID matches and required fields exist": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200 OK": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Post ID matches and required fields exist": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				141
+			],
+			"allTests": [
+				{
+					"Status code is 200 OK": true,
+					"Post ID matches and required fields exist": true
+				}
+			]
+		},
+		{
+			"id": "148ee50f-cf15-4527-8e8d-bb6bbe7520bb",
+			"name": "Create New Post",
+			"url": "https://jsonplaceholder.typicode.com/posts",
+			"time": 386,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"Status code is 201 Created": true,
+				"Created post contains sent title and new ID": true
+			},
+			"testPassFailCounts": {
+				"Status code is 201 Created": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Created post contains sent title and new ID": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				386
+			],
+			"allTests": [
+				{
+					"Status code is 201 Created": true,
+					"Created post contains sent title and new ID": true
+				}
+			]
+		},
+		{
+			"id": "d4072642-6471-48a4-9af3-803299514022",
+			"name": "Update Post",
+			"url": "https://jsonplaceholder.typicode.com/posts/1",
+			"time": 1268,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200 OK": true,
+				"Post title is updated successfully": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200 OK": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Post title is updated successfully": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				1268
+			],
+			"allTests": [
+				{
+					"Status code is 200 OK": true,
+					"Post title is updated successfully": true
+				}
+			]
+		},
+		{
+			"id": "a60b1901-e6dd-4e2b-9005-606351dfa249",
+			"name": "Delete Post",
+			"url": "https://jsonplaceholder.typicode.com/posts/1",
+			"time": 489,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200 OK": true,
+				"Response body is an empty object": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200 OK": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response body is an empty object": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				489
+			],
+			"allTests": [
+				{
+					"Status code is 200 OK": true,
+					"Response body is an empty object": true
+				}
+			]
+		},
+		{
+			"id": "4ecdc0c0-be4a-4329-aa31-f1647adc1d57",
+			"name": "Get Post With Invalid ID",
+			"url": "https://jsonplaceholder.typicode.com/posts/99999",
+			"time": 177,
+			"responseCode": {
+				"code": 404,
+				"name": "Not Found"
+			},
+			"tests": {
+				"Status code is 404 Not Found": true,
+				"Response body is empty object": true
+			},
+			"testPassFailCounts": {
+				"Status code is 404 Not Found": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response body is empty object": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				177
+			],
+			"allTests": [
+				{
+					"Status code is 404 Not Found": true,
+					"Response body is empty object": true
+				}
+			]
+		},
+		{
+			"id": "bc9fabc2-6b2c-42f7-a6e6-b389d5b3fbae",
+			"name": "Get Post With String ID",
+			"url": "https://jsonplaceholder.typicode.com/posts/abc",
+			"time": 318,
+			"responseCode": {
+				"code": 404,
+				"name": "Not Found"
+			},
+			"tests": {
+				"Status code is 404 Not Found": true,
+				"No post data is returned": true
+			},
+			"testPassFailCounts": {
+				"Status code is 404 Not Found": {
+					"pass": 1,
+					"fail": 0
+				},
+				"No post data is returned": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				318
+			],
+			"allTests": [
+				{
+					"Status code is 404 Not Found": true,
+					"No post data is returned": true
+				}
+			]
+		},
+		{
+			"id": "b778100a-ec9d-4c3b-a2af-ed7a65a7bb60",
+			"name": "Get Invalid Endpoint",
+			"url": "https://jsonplaceholder.typicode.com/wrongendpoint",
+			"time": 288,
+			"responseCode": {
+				"code": 404,
+				"name": "Not Found"
+			},
+			"tests": {
+				"Status code is 404 Not Found": true,
+				"Response time is under 2000ms": true
+			},
+			"testPassFailCounts": {
+				"Status code is 404 Not Found": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response time is under 2000ms": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				288
+			],
+			"allTests": [
+				{
+					"Status code is 404 Not Found": true,
+					"Response time is under 2000ms": true
+				}
+			]
+		},
+		{
+			"id": "c4e1d043-029f-4ff6-a428-a910b9a37a74",
+			"name": "Post To Invalid Endpoint",
+			"url": "https://jsonplaceholder.typicode.com/wrongendpoint",
+			"time": 506,
+			"responseCode": {
+				"code": 404,
+				"name": "Not Found"
+			},
+			"tests": {
+				"Status code is 404 Not Found": true,
+				"Resource is not created": true
+			},
+			"testPassFailCounts": {
+				"Status code is 404 Not Found": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Resource is not created": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				506
+			],
+			"allTests": [
+				{
+					"Status code is 404 Not Found": true,
+					"Resource is not created": true
+				}
+			]
+		}
+	],
+	"count": 1,
+	"totalTime": 4082,
+	"collection": {
+		"requests": [
+			{
+				"id": "9add387f-6d18-4dc4-b972-468f46ad72e6",
+				"method": "GET"
+			},
+			{
+				"id": "3e5a91e7-3a8e-4136-afc3-8bc6474f7b34",
+				"method": "GET"
+			},
+			{
+				"id": "148ee50f-cf15-4527-8e8d-bb6bbe7520bb",
+				"method": "POST"
+			},
+			{
+				"id": "d4072642-6471-48a4-9af3-803299514022",
+				"method": "PUT"
+			},
+			{
+				"id": "a60b1901-e6dd-4e2b-9005-606351dfa249",
+				"method": "DELETE"
+			},
+			{
+				"id": "4ecdc0c0-be4a-4329-aa31-f1647adc1d57",
+				"method": "GET"
+			},
+			{
+				"id": "bc9fabc2-6b2c-42f7-a6e6-b389d5b3fbae",
+				"method": "GET"
+			},
+			{
+				"id": "b778100a-ec9d-4c3b-a2af-ed7a65a7bb60",
+				"method": "GET"
+			},
+			{
+				"id": "c4e1d043-029f-4ff6-a428-a910b9a37a74",
+				"method": "POST"
+			}
+		]
+	}
+}
